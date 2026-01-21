@@ -1,0 +1,6 @@
+@import "tailwind";
+@layer utilities{
+    .inter{
+        font-family: "Inter", sans-serif;
+    }
+}
